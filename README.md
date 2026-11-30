@@ -73,7 +73,7 @@ Once the file is in your project root:
 Use DESIGN.md as the design reference for this UI task.
 ```
 
-Works with **Claude**, **Cursor**, **GitHub Copilot**, **Google Stitch**, and any AI tool that reads project files.
+Works with **Claude**, **Grok Build**, **GitHub Copilot**, **Google Stitch**, and any AI tool that reads project files.
 
 ---
 
